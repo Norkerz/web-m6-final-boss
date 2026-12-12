@@ -30,7 +30,7 @@ export default async function ArticuloPage({ params }: PageProps<"/ayuda/[slug]"
         <h2 id="pasos-guia">Qué puedes hacer</h2>
         <ol>
           {articulo.pasos.map((paso, indice) => (
-            <li key={paso.titulo}>
+            <li key={`${indice}-${paso.titulo}`}>
               <span aria-hidden="true" className="paso-numero">{indice + 1}</span>
               <div><h3>{paso.titulo}</h3><p>{paso.texto}</p></div>
             </li>

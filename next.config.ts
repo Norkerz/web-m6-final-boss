@@ -5,6 +5,7 @@ const nextConfig: NextConfig = {
     "/*": ["./src/data/articulos.json"],
   },
   turbopack: {
+    root: __dirname,
     rules: {
       "*.css": {
         loaders: ["@tailwindcss/turbopack"],
