@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { connection } from "next/server";
+import { Buscador } from "@/components/buscador";
 import { TarjetaGuia } from "@/components/tarjeta-guia";
 import { categorias } from "@/lib/articulos";
 import { obtenerArticulos } from "@/lib/catalogo";
@@ -16,6 +17,7 @@ export default async function CatalogoPage() {
         <h1>Guías de acceso</h1>
         <p>Encuentra instrucciones para resolver incidencias habituales de control de accesos.</p>
       </div>
+      <Buscador />
       <div className="catalogo">
         {categorias.map((categoria) => {
           const guias = articulos.filter((articulo) => articulo.categoria === categoria.id);
