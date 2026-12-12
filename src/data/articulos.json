@@ -1,0 +1,86 @@
+[
+  {
+    "slug": "lector-no-reconoce-huella",
+    "categoria": "biometria",
+    "titulo": "El lector no reconoce mi huella",
+    "resumen": "Comprueba la lectura y averigua cuándo debes solicitar una revisión de tu registro.",
+    "minutos": 3,
+    "palabrasClave": ["dedo", "sensor", "lector", "registro de huella"],
+    "pasos": [
+      { "titulo": "Prepara el dedo y el lector", "texto": "Asegúrate de que el dedo esté limpio y seco. Si el lector está visiblemente sucio, avisa al personal responsable para que lo limpie según su procedimiento." },
+      { "titulo": "Comprueba la lectura", "texto": "Coloca el dedo que registraste en el centro del lector y mantenlo quieto hasta que veas el resultado. Comprueba el mensaje que aparece en pantalla." },
+      { "titulo": "Solicita una revisión si el problema continúa", "texto": "Informa si solo ocurre con tu huella o si otras personas tienen el mismo problema. El responsable podrá confirmar si procede revisar tu registro." }
+    ],
+    "escalado": "Indica la sede, la puerta y la hora aproximada del intento. Evita adjuntar imágenes de tus huellas."
+  },
+  {
+    "slug": "actualizar-registro-biometrico",
+    "categoria": "biometria",
+    "titulo": "Necesito actualizar mi registro biométrico",
+    "resumen": "Identifica a quién solicitar un nuevo registro y cómo confirmar que ha quedado activo.",
+    "minutos": 2,
+    "palabrasClave": ["huella", "alta", "enrolamiento", "biometría"],
+    "pasos": [
+      { "titulo": "Consulta al responsable de accesos", "texto": "Indica que necesitas revisar tu registro y explica si el problema empezó tras un cambio de sede, equipo o puesto." },
+      { "titulo": "Realiza el registro por el canal autorizado", "texto": "Sigue las indicaciones del equipo responsable y verifica que se utilice un terminal habilitado para el registro." },
+      { "titulo": "Comprueba el resultado", "texto": "Haz una prueba en la puerta o el terminal autorizado y comunica el resultado si persiste el problema." }
+    ],
+    "escalado": "Si necesitas entrar mientras se revisa el registro, consulta qué procedimiento de acceso temporal aplica en tu sede."
+  },
+  {
+    "slug": "tarjeta-no-autorizada",
+    "categoria": "credenciales",
+    "titulo": "Mi tarjeta figura como no autorizada",
+    "resumen": "Distingue si falla la lectura de la tarjeta o si faltan permisos para esa puerta.",
+    "minutos": 3,
+    "palabrasClave": ["credencial", "permiso", "denegado", "tarjeta"],
+    "pasos": [
+      { "titulo": "Presenta solo tu tarjeta", "texto": "Sácala de la cartera y acércala al lector por separado. Observa si el terminal la detecta y qué aviso entrega." },
+      { "titulo": "Anota el mensaje y el lugar", "texto": "Si la tarjeta se reconoce pero el lector indica acceso denegado, anota la puerta y el horario para revisar los permisos asociados." },
+      { "titulo": "Confirma la vigencia de tu credencial", "texto": "Consulta al responsable si la tarjeta está activa, especialmente si es nueva o fue reemplazada recientemente." }
+    ],
+    "escalado": "Comparte la sede y el mensaje de pantalla con el responsable de accesos. Usa el canal interno para identificar tu credencial."
+  },
+  {
+    "slug": "acceso-en-otra-sede",
+    "categoria": "credenciales",
+    "titulo": "Mi acceso funciona en una sede y en otra no",
+    "resumen": "Revisa si tu credencial tiene el permiso de sede, puerta y horario correctos.",
+    "minutos": 2,
+    "palabrasClave": ["tarjeta", "sede", "permiso", "horario", "puerta"],
+    "pasos": [
+      { "titulo": "Confirma cuál es la entrada habilitada", "texto": "Verifica con recepción que esa puerta sea la entrada asignada a tu equipo o tipo de visita." },
+      { "titulo": "Comprueba sede y horario", "texto": "Facilita al responsable la sede de destino y las fechas previstas. Los permisos pueden variar según el edificio, la puerta o la franja horaria." },
+      { "titulo": "Vuelve a probar tras la confirmación", "texto": "Cuando el responsable confirme el permiso, prueba en la entrada indicada y anota cualquier mensaje que reaparezca." }
+    ],
+    "escalado": "Indica una sede donde sí funciona y otra donde falla. Eso permite distinguir un problema de tarjeta de uno de permisos."
+  },
+  {
+    "slug": "terminal-sin-conexion",
+    "categoria": "terminales",
+    "titulo": "El terminal muestra «Sin conexión»",
+    "resumen": "Reúne la información que necesita soporte para comprobar el estado del equipo.",
+    "minutos": 3,
+    "palabrasClave": ["red", "offline", "equipo", "terminal", "lector"],
+    "pasos": [
+      { "titulo": "Anota el aviso exacto", "texto": "Comprueba si la pantalla muestra «Sin conexión», un código de error u otro mensaje. Indica si el equipo todavía responde." },
+      { "titulo": "Identifica el equipo", "texto": "Anota la sede, la entrada y el identificador visible del terminal, si lo tiene." },
+      { "titulo": "Reporta el estado al responsable", "texto": "Indica desde cuándo ocurre y si hay más terminales afectados. Utiliza el procedimiento alternativo de tu sede si necesitas registrar un acceso." }
+    ],
+    "escalado": "El personal de soporte puede revisar la conectividad del equipo. No desconectes cables ni reinicies el dispositivo por tu cuenta."
+  },
+  {
+    "slug": "registro-asistencia-no-aparece",
+    "categoria": "terminales",
+    "titulo": "Mi registro de asistencia no aparece",
+    "resumen": "Comprueba la confirmación del terminal y prepara los datos para solicitar una revisión.",
+    "minutos": 2,
+    "palabrasClave": ["marcaje", "fichaje", "asistencia", "sincronización"],
+    "pasos": [
+      { "titulo": "Recuerda la confirmación del equipo", "texto": "Indica si el terminal mostró el aviso de operación correcta, un error o ningún mensaje." },
+      { "titulo": "Revisa el día y la hora", "texto": "Comprueba que estés mirando el día correcto en tu portal. Anota si el intento correspondía a una entrada o una salida." },
+      { "titulo": "Pide una revisión de la incidencia", "texto": "Sigue el canal de asistencia de tu empresa. Indica si el terminal estaba sin conexión o si el problema afecta a más registros." }
+    ],
+    "escalado": "Incluye fecha, hora aproximada, sede y terminal. El equipo autorizado podrá revisar el marcaje."
+  }
+]
