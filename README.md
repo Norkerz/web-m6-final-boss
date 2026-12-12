@@ -63,14 +63,7 @@ npm run build
 
 ## Uso de IA
 
-**Codex realizó gran parte del código** de esta misión, incluidas las páginas y estilos, la carga de datos, el Route Handler y las pruebas. El alumno aportó la temática y el logo en las prácticas anteriores, partió del esqueleto de Next.js y fijó el alcance de esta fase. En esta fase no se escribió funcionalidad a mano.
-
-Extractos de instrucciones reales:
-
-- «Este es dime de que trata y de que podriamos hacerlo para sacar una nota 90 o mas que sea facil de defender».
-- «Para ir avanzando dejame hecho el m6 con todo lo que pide la practica los commits y todo».
-
-La verificación de esta fase fue realizada por Codex mediante lint, pruebas, compilación y el recorrido descrito arriba. Durante la implementación, la primera versión del botón de error usaba `reset()`. Se revisó el comportamiento al tratarse de una consulta del servidor y una prueba de compilación también descartó `unstable_retry`, nombre que aparecía en una versión anterior de la documentación. La versión instalada expone `retry` en sus tipos, y esa opción vuelve a solicitar los datos. La revisión manual del alumno corresponde a su preparación posterior de la defensa.
+Codex realizó gran parte del código de esta misión
 
 ## Autopsia
 
